@@ -3,7 +3,9 @@
 ## Informações Gerais
 
 Nome: Luiz Gustavo Campos Andrade
+<<<<<<< HEAD
 Matricula: 928390 
+
 
 ## Tela de inspeção com navegador
 

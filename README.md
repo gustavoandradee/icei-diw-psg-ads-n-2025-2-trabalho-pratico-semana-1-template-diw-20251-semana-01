@@ -2,16 +2,16 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome: Luiz Gustavo Campos Andrade
+Matricula: 928390
 
 ## Tela de inspeção com navegador
 
-`<![alt text](image.png)>`
+`![alt text](image.png)`
 
 ## Tela de projeto no Replit
 
-`<![alt text](image-1.png)>`
+`![alt text](image-1.png)`
 
 
 ## Orientações sobre Linguagem MarkDown

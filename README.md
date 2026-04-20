@@ -9,18 +9,11 @@ Matricula: 928390
 
 <<<<<<< HEAD
 
-`![alt text](image.png)`
+![alt text](image.png)
 
 ## Tela de projeto no Replit
 
-`![alt text](image-1.png)`
-=======
-`<images/Printsite.png>`
-
-## Tela de projeto no Replit
-
-`<![alt text](image.png)>`
->>>>>>> gustavo
+![alt text](image-1.png)
 
 
 ## Orientações sobre Linguagem MarkDown
